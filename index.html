@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Aryan Taliyan — Software Engineer</title>
+<meta name="description" content="Portfolio of Aryan Taliyan — Software Engineer building scalable full-stack apps, developer tools and high-performance software." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<!-- Scroll progress -->
+<div class="scroll-progress"><div id="scroll-bar"></div></div>
+
+<!-- Animated background -->
+<div class="bg" id="bg" aria-hidden="true">
+  <div class="bg-gradient"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow-blue"></div>
+  <div class="bg-glow bg-glow-green"></div>
+  <div class="bg-spotlight" id="spotlight"></div>
+  <div class="particles" id="particles"></div>
+</div>
+
+<!-- Navbar -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="brand">AT<span class="cursor-blink">_</span></a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#about" data-nav="about">About</a>
+      <a href="#skills" data-nav="skills">Skills</a>
+      <a href="#projects" data-nav="projects">Projects</a>
+      <a href="#experience" data-nav="experience">Experience</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="https://github.com/aryantaliyan" target="_blank" rel="noreferrer" aria-label="GitHub" class="icon-btn"><i data-lucide="github"></i></a>
+      <a href="https://linkedin.com/in/aryan-taliyan" target="_blank" rel="noreferrer" aria-label="LinkedIn" class="icon-btn"><i data-lucide="linkedin"></i></a>
+      <a href="#" class="btn btn-outline btn-sm">RESUME <i data-lucide="download"></i></a>
+    </div>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu"><i data-lucide="menu"></i></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <a href="#" class="btn btn-outline">Resume <i data-lucide="download"></i></a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero container">
+  <div class="hero-status reveal">
+    <span class="dot"></span>
+    <span>&gt; Initializing portfolio... done</span>
+  </div>
+  <div class="hero-grid">
+    <div>
+      <p class="mono muted reveal">// Hello World.</p>
+      <h1 class="reveal">Aryan<br/>Taliyan.</h1>
+      <div class="type-wrap mono reveal">
+        <span id="typewriter" class="type"></span><span class="type-caret"></span>
+      </div>
+      <p class="lead muted reveal">I build scalable web applications, developer tools and high-performance software with clean architecture and great user experiences.</p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View Projects <i data-lucide="arrow-right"></i></a>
+        <a href="#" class="btn btn-outline"><i data-lucide="download"></i> Download Resume</a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="https://github.com/aryantaliyan" target="_blank" rel="noreferrer" aria-label="GitHub" class="icon-btn box"><i data-lucide="github"></i></a>
+        <a href="https://linkedin.com/in/aryan-taliyan" target="_blank" rel="noreferrer" aria-label="LinkedIn" class="icon-btn box"><i data-lucide="linkedin"></i></a>
+        <a href="mailto:aryantaliyan2004@gmail.com" aria-label="Email" class="icon-btn box"><i data-lucide="mail"></i></a>
+      </div>
+    </div>
+
+    <!-- Code editor -->
+    <div class="code-editor reveal">
+      <div class="code-glow"></div>
+      <div class="code-window float-slow">
+        <div class="code-titlebar">
+          <span class="tl-dot red"></span><span class="tl-dot yellow"></span><span class="tl-dot green"></span>
+          <span class="tl-file mono">engineer.ts</span>
+        </div>
+        <div class="code-body mono">
+          <div class="gutter" id="code-gutter"></div>
+          <pre class="code-lines" id="code-lines"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section container">
+  <div class="section-head reveal">
+    <div class="eyebrow">// about me</div>
+    <h2>Engineer. Builder. Learner.</h2>
+  </div>
+
+  <div class="about-bento">
+    <!-- Identity card -->
+    <div class="bento identity reveal" id="identity-card">
+      <div class="identity-bg"></div>
+      <div class="identity-top">
+        <span class="chip"><span class="status-dot"></span> Available for work</span>
+        <span class="chip mono">v2026.1</span>
+      </div>
+      <div class="identity-avatar">
+        <div class="avatar-ring"></div>
+        <div class="avatar">AT</div>
+      </div>
+      <div class="identity-info">
+        <div class="mono muted small">// engineer</div>
+        <h3>Aryan Taliyan</h3>
+        <div class="muted">&nbsp;</div>
+      </div>
+      <div class="identity-socials">
+        <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        <a href="#" aria-label="Mail"><i data-lucide="mail"></i></a>
+        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- Bio -->
+    <div class="bento bio reveal">
+      <div class="mono muted small">// bio.md</div>
+      <p>I'm a Computer Science student and passionate <span class="hl">Software Engineer</span> who loves building efficient, scalable and user-friendly applications. I enjoy turning complex problems into simple, beautiful and intuitive solutions.</p>
+      <div class="bio-signature">— shipping code since <span class="mono">2023</span></div>
+    </div>
+
+    <!-- Now playing -->
+    <div class="bento now reveal">
+      <div class="now-head">
+        <span class="now-pulse"></span>
+        <span class="mono small">CURRENTLY</span>
+      </div>
+      <div class="now-title">Building side projects &amp; learning system design</div>
+      <div class="now-meta mono small muted">B.Tech CSE · 2023–2027</div>
+    </div>
+
+    <!-- Focus -->
+    <div class="bento focus reveal">
+      <div class="mono muted small">// focus</div>
+      <div class="focus-title">Full Stack Development</div>
+      <div class="focus-tags">
+        <span>React</span><span>Node</span><span>MongoDB</span>
+      </div>
+    </div>
+
+    <!-- DSA -->
+    <div class="bento dsa reveal">
+      <div class="dsa-head">
+        <span class="dsa-ic"><i data-lucide="binary"></i></span>
+        <div>
+          <div class="mono muted small">// dsa &amp; problem solving</div>
+          <div class="dsa-title">Data Structures &amp; Algorithms</div>
+        </div>
+      </div>
+      <p class="dsa-copy">Solid command of <span class="hl">DSA in C++ &amp; Python</span> — I break down problems, reason about time/space complexity, and pick the right structure for the job. Proficient in arrays, hashing, linked lists, trees, graphs, recursion, dynamic programming, greedy methods and Big-O analysis.</p>
+    </div>
+
+    <!-- Small info tiles -->
+    <div class="mini-row reveal">
+      <div class="mini-chip"><span class="mini-ic"><i data-lucide="map-pin"></i></span><div><div class="label">Location</div><div class="value">Meerut, India</div></div></div>
+      <div class="mini-chip"><span class="mini-ic"><i data-lucide="graduation-cap"></i></span><div><div class="label">Education</div><div class="value">B.Tech CSE</div></div></div>
+      <div class="mini-chip"><span class="mini-ic"><i data-lucide="languages"></i></span><div><div class="label">Languages</div><div class="value">English · Hindi</div></div></div>
+      <div class="mini-chip"><span class="mini-ic"><i data-lucide="clock"></i></span><div><div class="label">Timezone</div><div class="value">GMT +5:30</div></div></div>
+    </div>
+
+    <!-- Stats bar -->
+    <div class="bento stats-bar reveal">
+      <div class="stat"><div class="stat-value mono" data-count="10" data-suffix="+">0</div><div class="label">Projects</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><div class="stat-value mono" data-count="20" data-suffix="+">0</div><div class="label">Technologies</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><div class="stat-value mono" data-count="100" data-suffix="+">0</div><div class="label">Commits</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><div class="stat-value mono" data-count="3" data-suffix="+">0</div><div class="label">Years</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section container">
+  <div class="section-head reveal">
+    <div class="eyebrow">// tech stack</div>
+    <h2>Tools I ship with.</h2>
+    <p class="sub muted">A curated set of technologies I use to design, build and deploy modern software.</p>
+  </div>
+  <div class="skills-grid" id="skills-grid"></div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects-scroll-section">
+  <div class="projects-scroll-wrap">
+    <div class="projects-sticky">
+      <div class="projects-head container reveal">
+        <div class="eyebrow">// featured work</div>
+        <h2>Selected projects.</h2>
+        <p class="sub muted">An endless loop — move your cursor to steer the rail.</p>
+      </div>
+      <div class="projects-track" id="projects-track"></div>
+      <div class="projects-hint">← move cursor to steer →</div>
+      <button class="projects-scroll-btn prev" aria-label="Previous projects"><i data-lucide="chevron-left"></i></button>
+      <button class="projects-scroll-btn next" aria-label="Next projects"><i data-lucide="chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section container">
+  <div class="section-head reveal">
+    <div class="eyebrow">// timeline</div>
+    <h2>Experience.</h2>
+    <p class="sub muted">A short walk through my journey so far — from first "hello world" to shipping full-stack products.</p>
+  </div>
+  <div class="xp-wrap">
+    <div class="xp-spine"><span class="xp-spine-glow"></span></div>
+    <div class="xp-items" id="timeline-items"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section container">
+  <div class="section-head reveal">
+    <div class="eyebrow">// let's connect</div>
+    <h2>Have an idea? Let's build it.</h2>
+    <p class="sub muted">Drop a message or ping me on any channel — I usually reply within a day.</p>
+  </div>
+
+  <div class="contact-shell reveal">
+    <div class="contact-orb contact-orb-a"></div>
+    <div class="contact-orb contact-orb-b"></div>
+
+    <div class="contact-layout">
+      <aside class="contact-side">
+        <div class="contact-side-head">
+          <div class="contact-avatar">AT</div>
+          <div>
+            <div class="mono small muted">// reach out</div>
+            <div class="contact-side-title">Let's talk.</div>
+          </div>
+        </div>
+        <p class="contact-side-copy">Open to internships, full-time roles &amp; interesting collaborations. Tell me about your idea, product or team.</p>
+
+        <div class="contact-channels">
+          <button id="copy-email" class="channel channel-primary">
+            <div class="channel-ic"><i data-lucide="mail"></i></div>
+            <div class="channel-text">
+              <div class="channel-label">Email</div>
+              <div class="channel-value">aryantaliyan2004@gmail.com</div>
+            </div>
+            <i id="copy-icon" class="icon-copy channel-action" data-lucide="copy"></i>
+          </button>
+
+          <a href="https://linkedin.com/in/aryan-taliyan" target="_blank" rel="noreferrer" class="channel">
+            <div class="channel-ic"><i data-lucide="linkedin"></i></div>
+            <div class="channel-text">
+              <div class="channel-label">LinkedIn</div>
+              <div class="channel-value">/in/aryan-taliyan</div>
+            </div>
+            <i data-lucide="arrow-up-right" class="channel-action"></i>
+          </a>
+
+          <a href="https://github.com/aryantaliyan" target="_blank" rel="noreferrer" class="channel">
+            <div class="channel-ic"><i data-lucide="github"></i></div>
+            <div class="channel-text">
+              <div class="channel-label">GitHub</div>
+              <div class="channel-value">/aryantaliyan</div>
+            </div>
+            <i data-lucide="arrow-up-right" class="channel-action"></i>
+          </a>
+
+          <div class="channel channel-static">
+            <div class="channel-ic"><i data-lucide="map-pin"></i></div>
+            <div class="channel-text">
+              <div class="channel-label">Based in</div>
+              <div class="channel-value">Meerut, UP · India</div>
+            </div>
+            <span class="mono small muted">GMT+5:30</span>
+          </div>
+        </div>
+
+        <div class="contact-availability">
+          <span class="pulse"><span></span><span></span></span>
+          Available for internships &amp; full-time roles
+        </div>
+      </aside>
+
+      <form class="contact-form-card" id="contact-form">
+        <div class="form-header">
+          <span class="form-dots"><i></i><i></i><i></i></span>
+          <span class="mono small muted">new-message.tsx</span>
+        </div>
+        <div class="form-body">
+          <div class="form-row">
+            <label class="field">
+              <span class="field-label"><i data-lucide="user"></i> Name</span>
+              <input required placeholder="Your name" />
+            </label>
+            <label class="field">
+              <span class="field-label"><i data-lucide="at-sign"></i> Email</span>
+              <input required type="email" placeholder="you@example.com" />
+            </label>
+          </div>
+          <label class="field">
+            <span class="field-label"><i data-lucide="tag"></i> Subject</span>
+            <input placeholder="What's this about?" />
+          </label>
+          <label class="field">
+            <span class="field-label"><i data-lucide="message-square"></i> Message</span>
+            <textarea required rows="6" placeholder="Tell me about your project, role, or idea..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary form-submit">
+            <i data-lucide="send"></i> Send Message
+          </button>
+          <div class="form-footnote mono small muted">↵ replies within ~24 hours</div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="mono small muted">AT<span class="brand-accent">_</span> · Designed &amp; developed by Aryan Taliyan</div>
+    <div class="mono small muted">© <span id="year"></span> All rights reserved.</div>
+    <a href="#home" aria-label="Back to top" class="icon-btn box"><i data-lucide="arrow-up"></i></a>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div id="toast" class="toast"></div>
+
+<script src="https://unpkg.com/lucide@0.294.0/dist/umd/lucide.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

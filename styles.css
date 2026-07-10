@@ -392,8 +392,8 @@ input,textarea{font:inherit;color:inherit}
 /* Responsive refinements: Experience & Contact */
 @media (max-width: 767px){
   .section{padding:72px 0}
-  #experience.section,#contact.section{padding-left:16px;padding-right:16px}
-  #experience.container,#contact.container{padding-left:0;padding-right:0}
+  #experience.section.container,
+  #contact.section.container{padding-left:20px;padding-right:20px}
   .section-head{margin-bottom:32px}
 
   /* Experience */

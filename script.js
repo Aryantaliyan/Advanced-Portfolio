@@ -190,44 +190,24 @@ document.querySelectorAll('[data-count]').forEach(el=>statObs.observe(el));
 // ==== Projects ====
 const projects = [
   { name:'Product Comparison Website', desc:'Compare products across multiple e-commerce platforms with price history, alerts and insights.',
-    tech:['Node.js','Express','MongoDB'], accent:'#3B82F6', preview:'dashboard' },
+    tech:['Node.js','Express','MongoDB'], accent:'#3B82F6',
+    img:'assets/product-comparison.png', liveUrl:'https://', githubUrl:'https://' },
   { name:'Student Ticketing System', desc:'A full-stack ticketing system to raise, track and manage student queries efficiently.',
-    tech:['Node.js','Express','MongoDB'], accent:'#22C55E', preview:'table' },
+    tech:['Node.js','Express','MongoDB'], accent:'#22C55E',
+    img:'images/CampusDesk.png', liveUrl:'https://campusdesk-ai.vercel.app/', githubUrl:'https://github.com/Aryantaliyan/campusdesk-ai' },
   { name:'Portfolio Website', desc:'A modern, minimal and responsive developer portfolio built with clean code and animations.',
-    tech:['HTML','CSS','JavaScript'], accent:'#a855f7', preview:'terminal' },
+    tech:['HTML','CSS','JavaScript'], accent:'#a855f7',
+    img:'assets/portfolio-website.png', liveUrl:'https://', githubUrl:'https://' },
   { name:'Keyboard Control App', desc:'A desktop application to control keyboard functions and automate repetitive tasks.',
-    tech:['Python','Tkinter','AutoHotkey'], accent:'#f59e0b', preview:'grid' },
+    tech:['Python','Tkinter','AutoHotkey'], accent:'#f59e0b',
+    img:'assets/keyboard-control.png', liveUrl:'https://', githubUrl:'https://' },
 ];
-function previewHTML(kind){
-  if(kind==='dashboard') return `
-    <div class="pv">
-      <div class="pv-dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
-      <div class="pv-cols">${[0,1,2].map(()=>`<div class="pv-tile"><div class="pv-bar filled"></div><div class="pv-bar" style="margin-top:8px;width:40px"></div><div class="pv-bar"></div></div>`).join('')}</div>
-      <div class="pv-chart"><svg viewBox="0 0 100 30" preserveAspectRatio="none" style="width:100%;height:100%"><polyline fill="none" stroke="#3B82F6" stroke-width="1.5" points="0,25 15,18 30,22 45,10 60,15 75,6 90,12 100,4"/></svg></div>
-    </div>`;
-  if(kind==='table') return `
-    <div class="pv">
-      <div style="display:flex;justify-content:space-between;margin-bottom:12px"><div class="pv-bar" style="width:96px;background:rgba(255,255,255,.4)"></div><div style="width:56px;height:20px;background:rgba(34,197,94,.3);border-radius:4px"></div></div>
-      ${[0,1,2,3,4].map(()=>`<div class="pv-row"><span class="pv-dot"></span><span class="pv-line"></span><span class="pv-bar" style="width:48px"></span></div>`).join('')}
-    </div>`;
-  if(kind==='terminal') return `
-    <div class="pv pv-term">
-      <div class="g">$ npm run build</div>
-      <div class="m">vite v8 building for production...</div>
-      <div>✓ 128 modules transformed</div>
-      <div class="b">dist/index.html      0.6 kb</div>
-      <div class="b">dist/assets/main.js  42.1 kb</div>
-      <div class="g">✓ built in 1.24s</div>
-      <div class="g">$ <span class="cursor-blink">_</span></div>
-    </div>`;
-  return `<div class="pv"><div class="pv-grid">${Array.from({length:16}).map((_,i)=>`<span style="opacity:${(i%5)/4+0.3}"></span>`).join('')}</div></div>`;
-}
 const projectsTrack = document.getElementById('projects-track');
 projectsTrack.innerHTML = projects.map(p=>`
   <article class="project-card reveal">
     <div class="project-inner">
       <div class="project-preview">
-        ${previewHTML(p.preview)}
+        <img src="${p.img}" alt="${p.name}">
         <div class="accent" style="background:${p.accent}"></div>
       </div>
       <div class="project-body">
@@ -235,8 +215,8 @@ projectsTrack.innerHTML = projects.map(p=>`
         <p class="desc">${p.desc}</p>
         <div class="project-tech">${p.tech.map(t=>`<span>${t}</span>`).join('')}</div>
         <div class="project-links">
-          <a href="#"><i data-lucide="external-link"></i> Live Demo</a>
-          <a href="#"><i data-lucide="github"></i> GitHub</a>
+          <a href="${p.liveUrl || '#'}" target="_blank" rel="noreferrer"><i data-lucide="external-link"></i> Live Demo</a>
+          <a href="${p.githubUrl || '#'}" target="_blank" rel="noreferrer"><i data-lucide="github"></i> GitHub</a>
         </div>
       </div>
     </div>

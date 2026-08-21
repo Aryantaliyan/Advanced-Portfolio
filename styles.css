@@ -238,6 +238,7 @@ input,textarea{font:inherit;color:inherit}
 .project-card:hover{border-color:rgba(255,255,255,.18);box-shadow:0 40px 90px -30px rgba(59,130,246,.35)}
 .project-card .project-inner{position:relative;height:100%;display:flex;flex-direction:column;transform:translateZ(0);transition:transform .25s ease}
 .project-preview{position:relative;height:55%;border-bottom:1px solid rgba(255,255,255,.06);background:linear-gradient(135deg,#0f0f10,#050505);overflow:hidden}
+.project-preview img{width:100%;height:100%;object-fit:cover;display:block}
 .project-preview .accent{position:absolute;bottom:-40px;left:50%;transform:translateX(-50%);width:160px;height:160px;border-radius:50%;opacity:.28;filter:blur(56px)}
 .project-body{padding:22px 24px;flex:1;display:flex;flex-direction:column}
 .project-body h3{margin:0;font-size:19px;font-weight:700;letter-spacing:-.01em}
@@ -274,23 +275,6 @@ input,textarea{font:inherit;color:inherit}
 }
 
 
-
-/* Project previews */
-.pv{padding:16px;font-family:"JetBrains Mono",monospace;font-size:10px;line-height:1.7;height:100%}
-.pv-dots{display:flex;gap:6px;margin-bottom:8px}
-.pv-dots span{width:8px;height:8px;border-radius:50%}
-.pv-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.pv-tile{border:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.02);border-radius:6px;padding:8px}
-.pv-bar{height:6px;background:rgba(255,255,255,.1);border-radius:3px;margin-top:4px}
-.pv-bar.filled{background:rgba(59,130,246,.6);width:32px;height:6px}
-.pv-chart{margin-top:8px;height:64px;border:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.02);border-radius:6px;padding:8px}
-.pv-row{display:flex;align-items:center;gap:8px;padding:8px;border:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.02);border-radius:6px;margin-top:8px}
-.pv-dot{width:16px;height:16px;border-radius:50%;background:rgba(34,197,94,.4);flex-shrink:0}
-.pv-line{flex:1;height:6px;background:rgba(255,255,255,.1);border-radius:3px}
-.pv-term{color:#e5e7eb}
-.pv-term .g{color:var(--green)}.pv-term .b{color:var(--blue)}.pv-term .m{color:var(--muted)}
-.pv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.pv-grid span{aspect-ratio:1;border:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.03);border-radius:6px;display:block}
 
 /* ============ EXPERIENCE ============ */
 .xp-wrap{position:relative;max-width:960px;margin:0 auto;padding:8px 0}
